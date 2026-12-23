@@ -10,9 +10,9 @@ GitHub 사용 규칙(작업 흐름, 비밀값, 이슈, README 양식)은 [GitHub
 
 | 팀 | 저장소 | 내용 |
 |---|---|---|
-| 플랫폼 | coshow2026-ai-agent-factory-platform (이전 예정) | Mobius, 관리자 페이지, 키오스크 |
-| 창고 | coshow2026-ai-agent-factory-warehouse (이전 예정) | 로봇팔·컨베이어 |
-| AGV | coshow2026-ai-agent-factory-agv (이전 예정) | AGV |
+| 플랫폼 | [coshow2026-ai-agent-factory-platform](https://github.com/iotcoss-student-project/coshow2026-ai-agent-factory-platform) | Mobius, 관리자 페이지, 키오스크 |
+| 창고 | [coshow2026-ai-agent-factory-warehouse](https://github.com/iotcoss-student-project/coshow2026-ai-agent-factory-warehouse) | 로봇팔·컨베이어 |
+| AGV | [coshow2026-ai-agent-factory-agv](https://github.com/iotcoss-student-project/coshow2026-ai-agent-factory-agv) | AGV |
 
 ## 전체 구성
 > 작성 예정: 서버 / 창고 노트북 / AGV 구성도, IP·포트
